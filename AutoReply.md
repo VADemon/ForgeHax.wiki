@@ -2,7 +2,7 @@ Misc > AutoReply replies automatically based on chat messages.
 
 `.autoreply enabled <0/1>`
 
-`.autoreply mode <reply/chat>` - how to answer? as private message "/r <msg>" or global chat
+`.autoreply mode <reply/chat>` - how to answer? as private message `/r <msg>` or global chat
 
 `.autoreply reply <string>` - the reply text. Multiple words must be within quotes.
 
