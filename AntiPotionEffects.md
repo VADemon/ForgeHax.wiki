@@ -2,4 +2,4 @@ Render > AntiPotionEffects stops rendering potion effects, e.g. Nausea. Disablin
 
 `.antipotioneffects enabled <0/1>`
 
-`.antipotioneffects no_particles <0/1>` - Stops particle effect from rendering on other entities. E.g. player with Poison effect will not show poisonous particles.
+`.antipotioneffects no_particles <0/1>` - Stops particle effects from rendering on other entities. E.g. player with Poison effect will not show poisonous particles.
