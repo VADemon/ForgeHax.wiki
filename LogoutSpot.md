@@ -1,4 +1,4 @@
-LogoutSpot saves player position when a player logs out, to trap combatloggers.
+LogoutSpot saves player position when a player logs out, to trap combatloggers. It only works for players who have logged out WITHIN your render distance (i.e. if they are visible to your client)
 
 `.logoutspot enabled <0/1>`
 
