@@ -2,4 +2,6 @@ World > Xray is somewhat similar to oldschool XRay's Cave Finder. It turns all b
 
 `.xray enabled <0/1>`
 
-`.xray opacity <0-255>` - opacity of world blocks. 255 - opaque (normal), 0 - fully transparent (all blocks invisible)
+`.xray opacity <0-255>` - opacity of world blocks.
+
+255 - opaque (normal), 0 - fully transparent (all blocks invisible)
