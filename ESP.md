@@ -1,12 +1,9 @@
 **ESP** is an addition to the HUD that reveals extra information about players, hostile and friendly mobs.
 
-`.esp enabled <0/1>`
-
-`.esp players <0/1/2/3>`
-
-`.esp hostile <0/1/2/3>`
-
-`.esp friendly <0/1/2/3>`
+```.esp enabled <0/1>
+.esp players <0/1/2/3>
+.esp hostile <0/1/2/3
+.esp friendly <0/1/2/3>```
 
 0 - Disabled
 
