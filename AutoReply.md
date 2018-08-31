@@ -4,6 +4,8 @@ Misc > AutoReply replies automatically based on chat messages.
 
 `.autoreply mode <reply/chat>` - how to answer? as private message `/r <msg>` or global chat
 
+Note: servers must support the `/r` command for replies.
+
 `.autoreply reply <string>` - the reply text. Multiple words must be within quotes.
 
 `.autoreply search <string>` - trigger words. Use this to enable AutoReply on different servers. Default: "whispers:"
