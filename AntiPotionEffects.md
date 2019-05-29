@@ -1,4 +1,4 @@
-Render > AntiPotionEffects stops rendering potion effects, e.g. Nausea. Disabling the module while your player still have an active effect will not re-start rendering any on-going effects.
+Render > **AntiPotionEffects** stops rendering potion effects, e.g. Nausea. Disabling the module while your player still have an active effect will not re-start rendering any on-going effects.
 
 `.antipotioneffects enabled <0/1>`
 
